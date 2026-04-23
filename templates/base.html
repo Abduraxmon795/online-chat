@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Telegram Clone</title>
+    <link rel="stylesheet" href="/static/chat.css">
+</head>
+<body>
+    <div style="max-width:600px;margin:40px auto;">
+        {% if user.is_authenticated %}
+            <p>Salom, {{ user.username }}! <a href="/accounts/logout/">Chiqish</a></p>
+        {% endif %}
+        {% block content %}{% endblock %}
+    </div>
+</body>
+</html>

@@ -1,0 +1,147 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #74ebd5 0%, #ACB6E5 100%);
+    margin: 0;
+    padding: 0;
+}
+#chat-container {
+    max-width: 600px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 4px 32px rgba(44, 62, 80, 0.18);
+    padding: 32px 32px 18px 32px;
+    position: relative;
+    overflow: hidden;
+}
+#chat-container:before {
+    content: '';
+    position: absolute;
+    top: -60px; left: -60px;
+    width: 180px; height: 180px;
+    background: #4f8cff33;
+    border-radius: 50%;
+    z-index: 0;
+}
+#chat-container > * { position: relative; z-index: 1; }
+#chat-log {
+    min-height: 220px;
+    max-height: 340px;
+    overflow-y: auto;
+    background: #f7faff;
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 18px;
+    box-shadow: 0 1px 4px #e3e9f7;
+}
+#chat-log p {
+    margin: 10px 0;
+    padding: 10px 16px;
+    border-radius: 16px 16px 16px 4px;
+    background: #e3e9f7;
+    display: inline-block;
+    max-width: 80%;
+    word-break: break-word;
+    position: relative;
+    font-size: 16px;
+    box-shadow: 0 1px 2px #e3e9f7;
+    transition: background 0.2s;
+}
+#chat-log p.own {
+    background: #c1e1c1;
+    text-align: right;
+    float: right;
+    border-radius: 16px 16px 4px 16px;
+}
+#chat-log p .msg-actions {
+    display: none;
+    position: absolute;
+    right: -60px;
+    top: 0;
+}
+#chat-log p:hover .msg-actions {
+    display: inline-block;
+}
+#chat-input, #username-input, #room-password, #search-room {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #b2bec3;
+    margin-right: 8px;
+    width: 60%;
+    font-size: 16px;
+    background: #f7faff;
+    transition: border 0.2s;
+}
+#chat-input:focus, #username-input:focus, #room-password:focus, #search-room:focus {
+    border: 1.5px solid #4f8cff;
+    outline: none;
+}
+#chat-submit, #save-username, #send-image, #toggle-password, #create-room, #search-btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(90deg, #4f8cff 0%, #2563eb 100%);
+    color: #fff;
+    cursor: pointer;
+    margin-right: 4px;
+    font-size: 16px;
+    font-weight: 500;
+    box-shadow: 0 2px 8px #4f8cff22;
+    transition: background 0.2s;
+}
+#chat-submit:hover, #save-username:hover, #send-image:hover, #toggle-password:hover, #create-room:hover, #search-btn:hover {
+    background: linear-gradient(90deg, #2563eb 0%, #4f8cff 100%);
+}
+#emoji-list {
+    margin: 12px 0 8px 0;
+    background: #f7faff;
+    border-radius: 8px;
+    padding: 6px 10px;
+    box-shadow: 0 1px 2px #e3e9f7;
+}
+#emoji-list span {
+    font-size: 24px;
+    cursor: pointer;
+    margin-right: 8px;
+    transition: transform 0.1s;
+}
+#emoji-list span:hover {
+    transform: scale(1.2);
+}
+#room-password {
+    width: 40%;
+}
+#image-preview {
+    max-width: 120px;
+    max-height: 120px;
+    display: block;
+    margin-top: 10px;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px #e3e9f7;
+}
+#room-list {
+    margin: 28px 0 16px 0;
+    background: #f8f9fa;
+    border-radius: 10px;
+    padding: 16px;
+    box-shadow: 0 1px 4px #e3e9f7;
+}
+.room-item {
+    padding: 10px 0;
+    border-bottom: 1px solid #e0e0e0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.room-item:last-child {
+    border-bottom: none;
+}
+.room-title {
+    font-weight: bold;
+    color: #2563eb;
+    font-size: 18px;
+}
+.room-users {
+    font-size: 14px;
+    color: #888;
+}
